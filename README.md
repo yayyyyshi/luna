@@ -1,18 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Luma Studio
 
-## Getting Started
+A premium Instagram-inspired social media web app 
+using **Next.js**, **Tailwind CSS**, **Firebase** and **Google AI Studio Gemini**.
 
-First, run the development server:
+## ✅ Features implemented
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Authentication:
+  - Email/password signup + login
+  - Google sign-in with OAuth
+  - Session state management
+- Profiles (leaderboard placeholder)
+- Feed:
+  - Firestore-powered watch and realtime updates
+  - Infinite-style post list
+  - Likes, comments, double-tap interaction
+  - UI animations and glassmorphism effects
+- AI integrations (Gemini API):
+  - Auto caption generation
+  - Search recommendations (NLP search)
+  - Feed ranking route
+  - Moderation route
+  - DM reply-generation assistant
+- UX/UI:
+  - Dark mode toggle
+  - Soft shadows, gradients, polished spacing
+
+## 🧩 Prerequisites
+
+- Node.js 18+
+- npm 10+
+- Firebase CLI (`npm install -g firebase-tools`)
+
+## 🚀 Local setup
+
+1. `npm install`
+2. `firebase login`
+3. `firebase init` (select Firestore, Authentication, Hosting)
+
+## 🔐 Environment variables
+
+Create `.env.local` with:
+
 ```
+NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_project.appspot.com
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
+
+GOOGLE_AI_API_KEY=your_google_ai_studio_api_key
+GOOGLE_AI_PROJECT_ID=your_google_project_id
+```
+
+## 📦 Run in development
+
+`npm run dev`
+
+## 📡 Deploy to Firebase Hosting
+
+1. `npm run build`
+2. `firebase deploy`
+
+## 🛡️ Production notes
+
+- Add Firestore rules for secure reading/writing.
+- Use Firebase Storage security for media files.
+- Extend Cloud Functions for notifications and moderation pipeline.
+- Add logging and analytics (Firebase Analytics, Performance).
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
